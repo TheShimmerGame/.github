@@ -10,4 +10,4 @@ It includes an embedded script that highlights components on hover and provides 
 This diagram is subject to change as the project evolves.
 
 [![Alt text](https://github.com/user-attachments/assets/6d3d87b6-b892-400a-bd2d-8d8ed8153e35) ](https://github.com/user-attachments/assets/6d3d87b6-b892-400a-bd2d-8d8ed8153e35)
-Open the image in full page to use the interactive highlighting and clickable navigation features.
+Open the image in full page to use the interactive highlighting and clickable navigation features. (Links currently point to example.com and will be populated as the systems are created)
