@@ -1,9 +1,7 @@
 
 Shimmer is an early-stage project focused on building a modular, scalable backend for an MMO server. The goal is to create a flexible foundation for world simulation, networking, authentication, cross-realm services, and live-service tooling as the project evolves.
 
-Below is the current server architecture overview:
-
-Overview diagram of the MMO server architecture, showing how major services and data flows connect across the system.
+Overview diagram of the the server architecture, showing how major services and data flows connect across the system.
 
 It includes an embedded script that highlights components on hover and provides clickable links to the corresponding GitHub project pages.
 
